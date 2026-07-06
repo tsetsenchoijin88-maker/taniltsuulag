@@ -1,0 +1,6 @@
+{
+  "name": "Tsetsen's Portfolio",
+  "description": "Professional developer portfolio with projects, bio, skills, and interactive Mongolian keyboard & Typeracer integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
